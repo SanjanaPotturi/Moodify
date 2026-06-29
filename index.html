@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moodify - Mood Music Recommender</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🎵 Moodify</h1>
+
+    <h3 id="greeting"></h3>
+
+    <input
+    type="text"
+    id="searchMood"
+    placeholder="Search mood..."
+    onkeyup="searchMood()">
+
+    <div class="moods">
+
+        <button onclick="showSongs('happy')">😊 Happy</button>
+
+        <button onclick="showSongs('sad')">😢 Sad</button>
+
+        <button onclick="showSongs('relax')">😴 Relax</button>
+
+        <button onclick="showSongs('study')">📚 Study</button>
+
+        <button onclick="showSongs('workout')">💪 Workout</button>
+
+        <button onclick="showSongs('party')">🎉 Party</button>
+
+        <button onclick="showSongs('romantic')">💕 Romantic</button>
+
+    </div>
+
+    <div class="result">
+
+        <h2>Recommended Songs</h2>
+
+        <div id="songs">
+
+            <p>Select a mood to get recommendations 🎶</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
